@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "probcast-eval"
+version = "0.1.0"
+description = "Evaluation tools for probabilistic forecasts: scoring rules, interval metrics, significance tests and regime-wise evaluation."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Zaheer Ul Hassan" }]
+dependencies = ["numpy>=1.22", "scipy>=1.8", "pandas>=1.4"]
+keywords = ["forecasting", "probabilistic forecasting", "CRPS", "quantile", "evaluation", "energy"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
