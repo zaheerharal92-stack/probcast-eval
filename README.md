@@ -18,7 +18,7 @@ Average scores can hide poor performance in the hours that matter most. A foreca
 ## Installation
 
 ```bash
-git clone https://github.com/<your-username>/probcast-eval.git
+git clone https://github.com/zaheerharal92-stack/probcast-eval.git
 cd probcast-eval
 pip install -e ".[test]"
 pytest -q
